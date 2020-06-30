@@ -26,7 +26,7 @@ Take into account this information **IS FOR INFORMATIONAL PURPOSES ONLY** and **
 repositories ([#348](https://github.com/chaoss/grimoirelab/issues/348))
 
 * **Data visualization**
-  - Support Open Distro for ElasticSearch - **Done** ([#219](https://github.com/chaoss/grimoirelab/issues/219)
+  - Support Open Distro for ElasticSearch - **Done** ([#219](https://github.com/chaoss/grimoirelab/issues/219))
   - Improve panels management
 
 * ****Monitoring****
