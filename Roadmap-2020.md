@@ -14,8 +14,8 @@ Take into account this information **IS FOR INFORMATIONAL PURPOSES ONLY** and **
 # Actions for 2020
 
 * **Data retrieval**
-  - Use Arthur as the only scheduler to fetch and retrieve data
-  - Remove support of data retrieval in Mordred
+  - Use Arthur as the only scheduler to fetch and retrieve data ([#350](https://github.com/chaoss/grimoirelab/issues/350))
+  - Remove support of data retrieval in Mordred ([#350](https://github.com/chaoss/grimoirelab/issues/350))
 
 * **Data management**
   - Develop API to store/access raw data ([#349](https://github.com/chaoss/grimoirelab/issues/349))
