@@ -18,15 +18,15 @@ Take into account this information **IS FOR INFORMATIONAL PURPOSES ONLY** and **
   - Remove support of data retrieval in Mordred
 
 * **Data management**
-  - Develop API to store/access raw data
-  - Release new version of Bestiary to manage projects
-  - Integrate Bestiary with Mordred
-  - Develop SortingHat as a web service
+  - Develop API to store/access raw data ([#349](https://github.com/chaoss/grimoirelab/issues/349))
+  - Release new version of Bestiary to manage projects ([#304](https://github.com/chaoss/grimoirelab/issues/304))
+  - Integrate Bestiary with Mordred ([#304](https://github.com/chaoss/grimoirelab/issues/304))
+  - Develop SortingHat as a web service ([#347](https://github.com/chaoss/grimoirelab/issues/347))
   - Create UI to manage analysis scope: projects, data sources, and
-repositories
+repositories ([#348](https://github.com/chaoss/grimoirelab/issues/348))
 
 * **Data visualization**
-  - Support Open Distro for ElasticSearch
+  - Support Open Distro for ElasticSearch - **Done** ([#219](https://github.com/chaoss/grimoirelab/issues/219)
   - Improve panels management
 
 * ****Monitoring****
@@ -34,7 +34,7 @@ repositories
   - Enhance log messages
 
 * **Releases**
-  - Develop tools for automated releases and to upgrade the stack
-  - Communicate clearly changes on the platform
+  - Develop tools for automated releases and to upgrade the stack - ([#240](https://github.com/chaoss/grimoirelab/issues/240))
+  - Communicate clearly changes on the platform - ([#240](https://github.com/chaoss/grimoirelab/issues/240))
   - Redefine how to release artifacts (docker images, pip packages,
-tarballs)
+tarballs) - ([#240](https://github.com/chaoss/grimoirelab/issues/240))
